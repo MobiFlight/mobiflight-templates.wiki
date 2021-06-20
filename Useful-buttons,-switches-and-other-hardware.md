@@ -9,7 +9,7 @@ These are just a short list of vendors, there are likely others too that work an
 * [TME.eu](https://www.tme.eu/) is a company in Poland, with a fast but affordable shipping and pretty good selection. 
   Some parts are clearly the same you find at Aliexpress, but they ship and deliver in a few days.
 
-*Note that any links to actual components on Aliexpress below are into one merchant, and as Aliexpress is a bit like EBay, the listings might go away - but searching for something similar should give you alternatives if that happens.*
+*Note that since Aliexpress is a bit like EBay, with a lot of "stores" that sell through the platform, the links might not work forever - but searching for something similar should give you alternatives if that happens.*
 
 ## Encoders
 
@@ -33,11 +33,7 @@ For mobiflight the 24 detent / pulse per revolution is pretty good choice, and t
 
 ![image](https://user-images.githubusercontent.com/2587818/122673706-61ded000-d1da-11eb-9d2c-5ddebd75c6e7.png)
 
-The real aviation grade toggles are expensive, and also very big, which makes mounting them on a PCBoard pretty hard. [These "small" toggle switches with a large handle](https://www.aliexpress.com/item/4000598302546.html) are very clever, as they dont need so much space behind the panel, and still look and feel bigger than the regular toggles of this type that have a very thin handle.
-
-
-
-
+The real aviation grade toggles are expensive, and also very big, which makes mounting them on a PCBoard pretty hard. But these ["T80 Z1" toggle switches combine a large handle with a small switch body](https://www.aliexpress.com/item/4000598302546.html), they are probably made for electric guitars and pedals, and are very clever, as they dont need so much space behind the panel, but still look and feel bigger than the regular toggles of this type that have a very thin handle. They are also available with different configurations like a three-position where one position has a spring-loaded return, that works nicely for example as a Citation CJ4 generator switch, where it has OFF, ON and a returning RESET state.
 
 ## Standoffs
 
