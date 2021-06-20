@@ -8,11 +8,11 @@ with a [Multimec 3FTH9 tactical pushbutton](https://www.mouser.fi/ProductDetail/
 top "lens" as the legend. The white text can be made visible with a blob white nail gel on the back side that 
 works nicely as a light diffuser for the text too.
 
-The particular pushbutton in question is not necessarily the best for this job, but since it can accomondate 
-a 3mm LED both in its center for a single led backlit pushbutton, and two leds on sides for a dual led "Korry" 
-construction, it is a nice one to use for a lot of things - and seems to do the job quite nicely.  
-It's not as cheap as the chinese pushbuttons, but it has a very good click feel and if you use it for many
-panels, the price goes down if you buy a larger bag of them.
+The particular pushbutton in question is made to use its own keycaps, but since it can accommodate 
+a 3mm LED both in its center for a single led backlit pushbutton, or two leds on its "shoulders" for a dual led "Korry" 
+construction, it does the job well. It's not as cheap as the chinese pushbuttons, but it has a very good click 
+feel and if you use it for many panels, the price goes down if you buy a larger bag of them at once. And 10 million
+clicks should last for a while.
 
 #### The finished button:
 ![image](https://user-images.githubusercontent.com/2587818/120824036-b4748700-c560-11eb-8a9f-6544af22138c.png)
