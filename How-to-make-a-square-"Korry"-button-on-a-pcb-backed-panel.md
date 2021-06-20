@@ -14,11 +14,14 @@ construction, it does the job well. It's not as cheap as the chinese pushbuttons
 feel and if you use it for many panels, the price goes down if you buy a larger bag of them at once. And 10 million
 clicks should last for a while.
 
+[The button body 3d model can be found on the misc_files folder](https://github.com/Mobiflight/mobiflight-templates/tree/main/misc_files)
+on this repository.
+
 #### The finished button:
 ![image](https://user-images.githubusercontent.com/2587818/120824036-b4748700-c560-11eb-8a9f-6544af22138c.png)
 
 #### The 3d printed part and the square "lens":
 ![image](https://user-images.githubusercontent.com/2587818/120824662-53997e80-c561-11eb-8cc0-6400c9c45c01.png)
 
-The button and leds work great on the 0.1" / 2.54mm hole pattern.
+The Multimec 3FTH9 button and leds work great on the 0.1" / 2.54mm hole pattern.
 ![image](https://user-images.githubusercontent.com/2587818/120824801-762b9780-c561-11eb-95d6-79e370ceac0c.png)
