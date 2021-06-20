@@ -1,7 +1,7 @@
 Welcome to the mobiflight-templates wiki! This contains some information about panel construction, and best practices we have learned so far. See the topics on the right for more information on any particular topic.
 
-# [How to make panels?](https://github.com/Mobiflight/mobiflight-templates/wiki/01.-How-to-make-panels%3F)
+## [How to make panels?](https://github.com/Mobiflight/mobiflight-templates/wiki/01.-How-to-make-panels%3F)
 
-# [Useful buttons, switches and other hardware](https://github.com/Mobiflight/mobiflight-templates/wiki/02.-Useful-buttons,-switches-and-other-hardware)
+## [Useful buttons, switches and other hardware](https://github.com/Mobiflight/mobiflight-templates/wiki/02.-Useful-buttons,-switches-and-other-hardware)
 
-# [How to make the square "Korry" switch?](https://github.com/Mobiflight/mobiflight-templates/wiki/How-to-make-a-square-%22Korry%22-button-on-a-pcb-backed-panel)
+## [How to make the square "Korry" switch?](https://github.com/Mobiflight/mobiflight-templates/wiki/How-to-make-a-square-%22Korry%22-button-on-a-pcb-backed-panel)
