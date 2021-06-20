@@ -9,6 +9,8 @@ These are just a short list of vendors, there are likely others too that work an
 * [TME.eu](https://www.tme.eu/) is a company in Poland, with a fast but affordable shipping and pretty good selection. 
   Some parts are clearly the same you find at Aliexpress, but they ship and deliver in a few days.
 
+*Note that any links to actual components on Aliexpress below are into one merchant, and as Aliexpress is a bit like EBay, the listings might go away - but searching for something similar should give you alternatives if that happens.*
+
 ## Encoders
 
 #### The dual concentric encoder
@@ -27,8 +29,16 @@ The alternative one is ELMA E37-VT6330-1 which can be found from Leo Bodnar's st
 
 For mobiflight the 24 detent / pulse per revolution is pretty good choice, and the EC11 style encoders pictured above can be found from many manufacturers, and they all have the same physical layout footprint. When you make panels using a circuit board on the back, you can also use encoders without mounting threads and nut & washer, but that does not hurt either, just leave them out when building your panel, as the encoder will be soldered pretty firmly on the pcboard anyway.
 
+## Toggle switches
+
+![image](https://user-images.githubusercontent.com/2587818/122673706-61ded000-d1da-11eb-9d2c-5ddebd75c6e7.png)
+
+The real aviation grade toggles are expensive, and also very big, which makes mounting them on a PCBoard pretty hard. [These "small" toggle switches with a large handle](https://www.aliexpress.com/item/4000598302546.html) are very clever, as they dont need so much space behind the panel, and still look and feel bigger than the regular toggles of this type that have a very thin handle.
+
+
+
 
 
 ## Standoffs
 
-The common nylon spacers can be used to mount the pcboard behind the panel at a particular distance. On many of the panels I have done, I tend to stick to 10mm which seems to fit many switches nicely, and the button caps can then be adjusted to fit the remaining space. 
+The common nylon spacers can be used to mount the pcboard behind the panel at a particular distance. On many of the panels I have done, I tend to stick to 10mm which seems to fit many switches nicely, and the button caps can then be adjusted to fit the remaining space. But the height of the standoff is dictated by your components really.
