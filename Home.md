@@ -1,1 +1,1 @@
-Welcome to the mobiflight-templates wiki!
+Welcome to the mobiflight-templates wiki! This contains some information about panel construction, and best practices we have learned so far. See the topics on the right for more information on any particular topic.
