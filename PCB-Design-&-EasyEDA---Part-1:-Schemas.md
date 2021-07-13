@@ -80,7 +80,7 @@ Our schema looks like this, hopefully it is correct 😅
 
 ![image](https://user-images.githubusercontent.com/2587818/125529970-71a7720b-7981-4464-a6db-50a608ef7c40.png)
 
-
+[Next, let's create the actual circuit board](https://github.com/Mobiflight/mobiflight-templates/wiki/PCB-Design-&-EasyEDA-Part-2:-PCB-Design).
 
 
 
