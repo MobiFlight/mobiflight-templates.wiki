@@ -76,8 +76,7 @@ Pins 4,6,8 and 9 support PWM dimming of leds on the Pro Micro, so we are using t
 
 Our schema looks like this, hopefully it is correct 😅 
 
-![image](https://user-images.githubusercontent.com/2587818/125529240-db15a9a3-03d5-454e-9edb-3070a0b52aea.png)
-
+![image](https://user-images.githubusercontent.com/2587818/125529868-31069f06-ee3d-46a0-9616-c8167b987b41.png)
 
 
 
