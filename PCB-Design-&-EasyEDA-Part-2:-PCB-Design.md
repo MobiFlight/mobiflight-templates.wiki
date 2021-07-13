@@ -1,4 +1,10 @@
-**Disclaimer:** I know nothing about this stuff really, apart from learning by trial and error. So if you have experience in pcb design and want to share some best practices / useful tips, please do so. You can for example file an issue on this repository and write your improvements there.
+# Disclaimer
+
+## I know nothing about this stuff really, apart from learning by trial and error. 
+
+So if you have experience in pcb design and want to share some best practices / useful tips, please do so. You can for example file an issue on this repository and write your improvements there.
+
+# Let's get started!
 
 Now that our schema from [the first part of this tutorial](https://github.com/Mobiflight/mobiflight-templates/wiki/PCB-Design-&-EasyEDA---Part-1:-Schemas) is ready, save your work, and do **Design > Convert Schematic to PCB**. It is a good idea to "Check nets" first, as this will catch any unconnected wires. It will also notice your unused pins on the Arduino, so you might want to place some more "unconnected" X's on those pins, and click the "refresh" arrow on the Nets exclamation marks on the left side. Once all unused pins are marked, the list should contain only your actual wires. If there are still exlamation marks, check that all wires connect to the pins on both ends, sometimes they might not. 
 
