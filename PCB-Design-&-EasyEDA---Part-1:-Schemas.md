@@ -10,9 +10,11 @@ It all starts from the idea - or actual aircraft panel. A great way to design yo
 
 For this tutorial, we'll do the Citation CJ4 Engine "Run/stop" panel:
 
-![image](https://user-images.githubusercontent.com/2587818/125517452-9e47e8a4-e07f-4ace-abe1-62af1e2d14f6.png)
+![image](https://user-images.githubusercontent.com/2587818/125530988-21c0743c-8899-4547-9d01-06f6e34e5cbb.png)
 
 It is very simple - it uses two buttons, with two leds each, and some lettering in the panel itself. This should be doable with an [Arduino Pro Micro](https://www.sparkfun.com/products/12640) (link goes to Sparkfun that designed the original, which might be a good choice to support the creation of open source hardware, though cheap clones on aliexpress also work. It has 16 I/O pins of which 5 can do PWM, so it should be just right for this, and the smaller footprint of the module makes things much easier - because we are doing things a bit differently - we'll be piggypacking the Arduino on the reverse side of the circuit board, essentially making a fully standalone USB panel.
+
+We sketch a pcb in green just for a visual reference at this point, and make it slightly inset from the outer panel to avoid interference with other panels next to it, and making it also possible to make a laser cut box casing from 2mm acrylic for the back if desired. Lets take a note that the pcb rectangle is 120.45mm tall and 34.60mm wide as drawn.
 
 ![image](https://user-images.githubusercontent.com/2587818/125517847-03c132fa-46d9-46be-9885-53cbbeaebc40.png)
 
