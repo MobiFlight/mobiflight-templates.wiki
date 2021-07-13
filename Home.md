@@ -6,5 +6,5 @@ Welcome to the mobiflight-templates wiki! This contains some information about p
 
 ## [How to make the square "Korry" switch?](https://github.com/Mobiflight/mobiflight-templates/wiki/How-to-make-a-square-%22Korry%22-button-on-a-pcb-backed-panel)
 
-## PCB Design
-### [PCB Design & EasyEDA - Part 1: Schemas](https://github.com/Mobiflight/mobiflight-templates/wiki/PCB-Design-&-EasyEDA---Part-1:-Schemas) | [PCB Design & EasyEDA Part 2: PCB Design](https://github.com/Mobiflight/mobiflight-templates/wiki/PCB-Design-&-EasyEDA-Part-2:-PCB-Design)
+## PCB Design & EasyEDA
+### [Part 1: Schemas](https://github.com/Mobiflight/mobiflight-templates/wiki/PCB-Design-&-EasyEDA---Part-1:-Schemas) | [Part 2: PCB Design](https://github.com/Mobiflight/mobiflight-templates/wiki/PCB-Design-&-EasyEDA-Part-2:-PCB-Design)
