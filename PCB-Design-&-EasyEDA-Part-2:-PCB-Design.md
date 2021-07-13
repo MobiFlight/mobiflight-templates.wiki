@@ -1,3 +1,5 @@
+**Disclaimer:** I know nothing about this stuff really, apart from learning by trial and error. So if you have experience in pcb design and want to share some best practices / useful tips, please do so. You can for example file an issue on this repository and write your improvements there.
+
 Now that our schema from [the first part of this tutorial](https://github.com/Mobiflight/mobiflight-templates/wiki/PCB-Design-&-EasyEDA---Part-1:-Schemas) is ready, save your work, and do **Design > Convert Schematic to PCB**. It is a good idea to "Check nets" first, as this will catch any unconnected wires. It will also notice your unused pins on the Arduino, so you might want to place some more "unconnected" X's on those pins, and click the "refresh" arrow on the Nets exclamation marks on the left side. Once all unused pins are marked, the list should contain only your actual wires. If there are still exlamation marks, check that all wires connect to the pins on both ends, sometimes they might not. 
 
 Then convert to pcb again, and set the size of the board to our 120.45mm x 34.60mm. Click Apply and we are greeted with this lovely masterpiece of a Rat's Nest:
@@ -30,7 +32,7 @@ So we end up with something like this:
 
 ![image](https://user-images.githubusercontent.com/2587818/125534992-04718f61-c825-4ecd-858c-bb664b5585d9.png)
 
-We enable the document layer again and place 3.2mm or so holes on the corners of our pcb, and then run the Route -> AutoRouter and Magic happens! Our creation suddenly looks way more professional than we ever expected.
+We enable the document layer again and place 3.2mm or so holes on the corners of our pcb, and then run the Route -> AutoRouter and Magic happens! Our creation suddenly looks way more professional than we ever expected. Alternate (and often better) than autorouting, there are also tools to draw the wires yourself, using the blue connecting lines as a reference. But for simple panels, the autorouter also usually works fine.
 
 ![image](https://user-images.githubusercontent.com/2587818/125535629-c24d6a39-1cce-471e-b280-3dc6206fe2bc.png)
 
